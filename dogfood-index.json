@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "line": {
+    "repo": "nsiccha/SciMLBase.jl",
+    "ref": "dogfood",
+    "sha": "2b957c12f4b7b48ab835bc1ce0f28435e146489f"
+  },
+  "upstream": {
+    "repo": "SciML/SciMLBase.jl",
+    "ref": "master",
+    "sha": "f75f097ea713f757a257078051032f4936dd5b20"
+  },
+  "problems": [
+    {
+      "id": "docstringextensions-010",
+      "role": "fix",
+      "title": "Allow DocStringExtensions 0.10 in SciMLBase",
+      "summary": "The SciMLBase compatibility bound excludes DocStringExtensions 0.10. Widen it while retaining the existing 0.9.5 range.",
+      "repairs": [],
+      "upstream_refs": [],
+      "fix": {
+        "branch": "compat-docstringextensions-010",
+        "commits": [
+          {
+            "sha": "2b957c12f4b7b48ab835bc1ce0f28435e146489f",
+            "title": "Allow DocStringExtensions 0.10",
+            "original": [
+              "2b957c12f4b7b48ab835bc1ce0f28435e146489f"
+            ]
+          }
+        ],
+        "why_together": "One compatibility entry changes. The upstream topic contains only this change; the maintained branch preserves its existing repairs."
+      },
+      "depends_on": [],
+      "requires": [],
+      "validation": [
+        {
+          "base": "f75f097ea713f757a257078051032f4936dd5b20",
+          "julia": "1.10.12",
+          "bounds": "DocStringExtensions 0.10.2 forced through its exact source",
+          "tests": [
+            "Consumer precompile with WarmupHMC and Pathfinder",
+            "Render docstrings from OptimizationBase, SciMLBase, EnsembleAnalysis, SciMLOperators and SparseConnectivityTracer",
+            "Construct and evaluate an OptimizationProblem",
+            "Load WarmupHMC and PathfinderDynamicHMCExt"
+          ],
+          "result": "passed",
+          "detail": "718 named assertions passed: 712 documentation assertions for 711 entries, two construction checks, four downstream load checks. Consumer precompile checked 187 packages with zero tolerated failures. Both SciMLBase and OptimizationBase bounds were widened, and upstream SciMLOperators and SparseConnectivityTracer sources already allowing 0.10 were selected. Full package suites and AD backend coverage were not run. Tested SciMLBase 2b957c12f4b7b48ab835bc1ce0f28435e146489f and Optimization dogfood 13c4f3c5aa70b88e212f9960a7d50a0f474fe2a2."
+        }
+      ]
+    }
+  ],
+  "prepared_at": "2026-12-02T17:45:04Z"
+}
