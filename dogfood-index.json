@@ -3,12 +3,12 @@
   "line": {
     "repo": "nsiccha/SciMLBase.jl",
     "ref": "dogfood",
-    "sha": "2b957c12f4b7b48ab835bc1ce0f28435e146489f"
+    "sha": "c20645778f6de618effbdc8d073634f0986a06d9"
   },
   "upstream": {
     "repo": "SciML/SciMLBase.jl",
     "ref": "master",
-    "sha": "f75f097ea713f757a257078051032f4936dd5b20"
+    "sha": "6ce16ea3d19e34799a47bb16ba52261a8ee72f20"
   },
   "problems": [
     {
@@ -46,9 +46,22 @@
           ],
           "result": "passed",
           "detail": "718 named assertions passed: 712 documentation assertions for 711 entries, two construction checks, four downstream load checks. Consumer precompile checked 187 packages with zero tolerated failures. Both SciMLBase and OptimizationBase bounds were widened, and upstream SciMLOperators and SparseConnectivityTracer sources already allowing 0.10 were selected. Full package suites and AD backend coverage were not run. Tested SciMLBase 2b957c12f4b7b48ab835bc1ce0f28435e146489f and Optimization dogfood 13c4f3c5aa70b88e212f9960a7d50a0f474fe2a2."
+        },
+        {
+          "base": "6ce16ea3d19e34799a47bb16ba52261a8ee72f20",
+          "julia": "1.10.12",
+          "bounds": "forced",
+          "tests": [
+            "test/problem_building_test.jl",
+            "test/solution_interface.jl",
+            "test/split_function_evaluation.jl",
+            "Render every SciMLBase docstring"
+          ],
+          "result": "passed",
+          "detail": "341 of 341 assertions passed: 340 from the three test files upstream changed, plus rendering all 513 SciMLBase docstring entries. Resolved and strictly precompiled with DocStringExtensions 0.10.2, using upstream SciMLOperators source 1059c2d049d0270c8ca8283b3375fd01ec0a64c3 (its released 1.30.4 still caps DocStringExtensions at 0.9.5). Full package suite and AD backends were not run."
         }
       ]
     }
   ],
-  "prepared_at": "2026-12-02T17:45:04Z"
+  "prepared_at": "2026-12-05T09:50:00Z"
 }
