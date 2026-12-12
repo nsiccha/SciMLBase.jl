@@ -3,12 +3,12 @@
   "line": {
     "repo": "nsiccha/SciMLBase.jl",
     "ref": "dogfood",
-    "sha": "c20645778f6de618effbdc8d073634f0986a06d9"
+    "sha": "3f2fe885a840d084c1bfb89ae8ffdcaaf5c169db"
   },
   "upstream": {
     "repo": "SciML/SciMLBase.jl",
     "ref": "master",
-    "sha": "6ce16ea3d19e34799a47bb16ba52261a8ee72f20"
+    "sha": "e9e185113ff980ba6f8d5b36d0b5dc724e47dabe"
   },
   "problems": [
     {
@@ -59,9 +59,22 @@
           ],
           "result": "passed",
           "detail": "341 of 341 assertions passed: 340 from the three test files upstream changed, plus rendering all 513 SciMLBase docstring entries. Resolved and strictly precompiled with DocStringExtensions 0.10.2, using upstream SciMLOperators source 1059c2d049d0270c8ca8283b3375fd01ec0a64c3 (its released 1.30.4 still caps DocStringExtensions at 0.9.5). Full package suite and AD backends were not run."
+        },
+        {
+          "base": "e9e185113ff980ba6f8d5b36d0b5dc724e47dabe",
+          "julia": "1.10.12",
+          "bounds": "forced",
+          "result": "passed",
+          "tests": [
+            "Render 562 SciMLBase documentation entries with DocStringExtensions 0.10.2",
+            "test/ensemble_tests.jl",
+            "test/problem_building_test.jl",
+            "test/solution_interface.jl"
+          ],
+          "detail": "934 of 934 assertions passed on 3f2fe885a840d084c1bfb89ae8ffdcaaf5c169db. Tested with the registered releases of DocStringExtensions 0.10.2 and SciMLOperators 1.30.5. These focused checks exclude the full suite and AD backends."
         }
       ]
     }
   ],
-  "prepared_at": "2026-12-05T09:50:00Z"
+  "prepared_at": "2026-12-12T12:44:18Z"
 }
