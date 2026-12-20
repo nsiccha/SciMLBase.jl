@@ -3,33 +3,36 @@
   "line": {
     "repo": "nsiccha/SciMLBase.jl",
     "ref": "dogfood",
-    "sha": "3f2fe885a840d084c1bfb89ae8ffdcaaf5c169db"
+    "sha": "cfe27c67bf6b218358f19148ac442ce3bb0a55ed"
   },
   "upstream": {
     "repo": "SciML/SciMLBase.jl",
     "ref": "master",
-    "sha": "e9e185113ff980ba6f8d5b36d0b5dc724e47dabe"
+    "sha": "d5ea2e65f475bd0b2990abdde40a24850cf4c85f"
   },
   "problems": [
     {
       "id": "docstringextensions-010",
       "role": "fix",
-      "title": "Allow DocStringExtensions 0.10 in SciMLBase",
-      "summary": "The SciMLBase compatibility bound excludes DocStringExtensions 0.10. Widen it while retaining the existing 0.9.5 range.",
+      "title": "DocStringExtensions 0.10 support landed in SciMLBase 3.60.0",
+      "summary": "Upstream accepted the same change in pull request #1708. Since 3.60.0, SciMLBase allows DocStringExtensions 0.10 alongside 0.9.5. This merge matches the upstream 3.62.0 tree exactly.",
       "repairs": [],
-      "upstream_refs": [],
+      "upstream_refs": [
+        {
+          "url": "https://github.com/SciML/SciMLBase.jl/issues/1703",
+          "relation": "reports"
+        },
+        {
+          "url": "https://github.com/SciML/SciMLBase.jl/pull/1708",
+          "relation": "superseded-by"
+        }
+      ],
       "fix": {
-        "branch": "compat-docstringextensions-010",
-        "commits": [
-          {
-            "sha": "2b957c12f4b7b48ab835bc1ce0f28435e146489f",
-            "title": "Allow DocStringExtensions 0.10",
-            "original": [
-              "2b957c12f4b7b48ab835bc1ce0f28435e146489f"
-            ]
-          }
+        "originals": [
+          "2b957c12f4b7b48ab835bc1ce0f28435e146489f"
         ],
-        "why_together": "One compatibility entry changes. The upstream topic contains only this change; the maintained branch preserves its existing repairs."
+        "commits": [],
+        "why_together": "The single original compatibility change is preserved for reference. It is already present upstream as bb572d1686ef1ac664cb0d3370200d471525da27."
       },
       "depends_on": [],
       "requires": [],
@@ -72,9 +75,24 @@
             "test/solution_interface.jl"
           ],
           "detail": "934 of 934 assertions passed on 3f2fe885a840d084c1bfb89ae8ffdcaaf5c169db. Tested with the registered releases of DocStringExtensions 0.10.2 and SciMLOperators 1.30.5. These focused checks exclude the full suite and AD backends."
+        },
+        {
+          "base": "d5ea2e65f475bd0b2990abdde40a24850cf4c85f",
+          "julia": "1.10.12",
+          "bounds": "forced",
+          "result": "passed",
+          "tests": [
+            "Render all 571 SciMLBase documentation entries with DocStringExtensions 0.10.2",
+            "test/adapt.jl",
+            "test/public_interface.jl",
+            "test/problem_building_test.jl",
+            "test/solution_interface.jl"
+          ],
+          "detail": "All 1,280 checks passed on cfe27c67bf6b218358f19148ac442ce3bb0a55ed with SciMLOperators 1.30.5. The 571 documentation checks and 709 package assertions cover adaptation, public interfaces, problem construction and solution interfaces. No full package or AD backend run."
         }
-      ]
+      ],
+      "draft": null
     }
   ],
-  "prepared_at": "2026-12-12T12:44:18Z"
+  "prepared_at": "2026-12-20T11:51:52Z"
 }
