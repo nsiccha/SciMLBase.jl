@@ -3,19 +3,19 @@
   "line": {
     "repo": "nsiccha/SciMLBase.jl",
     "ref": "dogfood",
-    "sha": "cfe27c67bf6b218358f19148ac442ce3bb0a55ed"
+    "sha": "d22a099f6712e1267c6a81d2f2fb2064e6fdb7c2"
   },
   "upstream": {
     "repo": "SciML/SciMLBase.jl",
     "ref": "master",
-    "sha": "d5ea2e65f475bd0b2990abdde40a24850cf4c85f"
+    "sha": "dd32f8f4a1c2fda1b9862862c02cb3840645dcda"
   },
   "problems": [
     {
       "id": "docstringextensions-010",
       "role": "fix",
       "title": "DocStringExtensions 0.10 support landed in SciMLBase 3.60.0",
-      "summary": "Upstream accepted the same change in pull request #1708. Since 3.60.0, SciMLBase allows DocStringExtensions 0.10 alongside 0.9.5. This merge matches the upstream 3.62.0 tree exactly.",
+      "summary": "SciMLBase has allowed DocStringExtensions 0.10 alongside 0.9.5 since 3.60.0. Upstream pull request #1708 resolved the compatibility issue. The merged tree matches upstream 3.63.7 exactly.",
       "repairs": [],
       "upstream_refs": [
         {
@@ -89,10 +89,24 @@
             "test/solution_interface.jl"
           ],
           "detail": "All 1,280 checks passed on cfe27c67bf6b218358f19148ac442ce3bb0a55ed with SciMLOperators 1.30.5. The 571 documentation checks and 709 package assertions cover adaptation, public interfaces, problem construction and solution interfaces. No full package or AD backend run."
+        },
+        {
+          "base": "dd32f8f4a1c2fda1b9862862c02cb3840645dcda",
+          "julia": "1.10.12",
+          "bounds": "forced",
+          "result": "passed",
+          "tests": [
+            "Render all SciMLBase documentation with DocStringExtensions 0.10.2",
+            "test/adapt.jl",
+            "test/public_interface.jl",
+            "test/problem_building_test.jl",
+            "test/solution_interface.jl"
+          ],
+          "detail": "All 1,462 checks passed on d22a099f6712e1267c6a81d2f2fb2064e6fdb7c2 with SciMLOperators 1.31.1. This covers 571 documentation entries and 891 package assertions. The full suite and AD backends were outside this run."
         }
       ],
       "draft": null
     }
   ],
-  "prepared_at": "2026-12-20T11:51:52Z"
+  "prepared_at": "2026-12-26T09:40:57Z"
 }
