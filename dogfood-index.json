@@ -3,19 +3,19 @@
   "line": {
     "repo": "nsiccha/SciMLBase.jl",
     "ref": "dogfood",
-    "sha": "d22a099f6712e1267c6a81d2f2fb2064e6fdb7c2"
+    "sha": "67cb0ce0a849d24bff137d937a5901c340d6f453"
   },
   "upstream": {
     "repo": "SciML/SciMLBase.jl",
     "ref": "master",
-    "sha": "dd32f8f4a1c2fda1b9862862c02cb3840645dcda"
+    "sha": "6a4ae8163bfb1dc7e9ed9ff35deb3b248634675e"
   },
   "problems": [
     {
       "id": "docstringextensions-010",
       "role": "fix",
       "title": "DocStringExtensions 0.10 support landed in SciMLBase 3.60.0",
-      "summary": "SciMLBase has allowed DocStringExtensions 0.10 alongside 0.9.5 since 3.60.0. Upstream pull request #1708 resolved the compatibility issue. The merged tree matches upstream 3.63.7 exactly.",
+      "summary": "SciMLBase has allowed DocStringExtensions 0.10 alongside 0.9.5 since 3.60.0. Upstream pull request #1708 resolved the compatibility issue. The merged tree matches upstream 3.67.2 exactly.",
       "repairs": [],
       "upstream_refs": [
         {
@@ -103,10 +103,22 @@
             "test/solution_interface.jl"
           ],
           "detail": "All 1,462 checks passed on d22a099f6712e1267c6a81d2f2fb2064e6fdb7c2 with SciMLOperators 1.31.1. This covers 571 documentation entries and 891 package assertions. The full suite and AD backends were outside this run."
+        },
+        {
+          "base": "67cb0ce0a849d24bff137d937a5901c340d6f453",
+          "julia": "1.10.12",
+          "bounds": "forced",
+          "result": "passed",
+          "tests": [
+            "Render all SciMLBase documentation with DocStringExtensions 0.10.2",
+            "test/public_interface.jl",
+            "test/problem_building_test.jl"
+          ],
+          "detail": "All 1,151 checks passed with SciMLOperators 1.32.4, covering 572 documentation entries, 329 interface checks and 250 problem construction checks. The full suite and AD backends were outside this run."
         }
       ],
       "draft": null
     }
   ],
-  "prepared_at": "2026-12-26T09:40:57Z"
+  "prepared_at": "2027-01-02T09:46:01Z"
 }
